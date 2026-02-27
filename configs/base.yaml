@@ -1,0 +1,30 @@
+# ============================================================
+#  base.yaml — base experiment configuration
+#  [FILL] Override any value in a child config.
+# ============================================================
+
+experiment:
+  name: "[FILL]"
+  seed: 42
+
+data:
+  train_path: "data/train.csv"     # [FILL]
+  val_path: "data/val.csv"         # [FILL]
+  test_path: "data/test.csv"       # [FILL]
+  batch_size: 32                   # [FILL]
+
+model:
+  architecture: "[FILL]"
+  hidden_dim: 256                  # [FILL]
+  dropout: 0.1                     # [FILL]
+
+training:
+  epochs: 50                       # [FILL]
+  learning_rate: 0.001             # [FILL]
+  optimizer: "adam"                # [FILL]
+  scheduler: "cosine"              # [FILL]
+
+logging:
+  wandb: false                     # [FILL] true to enable W&B logging
+  log_every: 10
+  save_dir: "models/"
